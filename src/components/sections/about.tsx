@@ -4,7 +4,9 @@ import { Briefcase } from "lucide-react";
 
 const keyHighlights = [
     "Cloud Automation", "Leadership", "Technical Writing", "CI/CD",
-    "Infrastructure as Code (IaC)", "Team Management", "Platform Engineering", "DevOps"
+    "Infrastructure as Code (IaC)", "Team Management", "Platform Engineering", "DevOps",
+    "Sovereign AI", "Fractional CTO", "Technology Advisory", "Software System Architecture",
+    "AI-Built App Security & Compliance"
 ];
 
 const enterpriseExperience = [

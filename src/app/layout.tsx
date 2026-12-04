@@ -19,8 +19,8 @@ const openSans = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Saravanan Gnanaguru | Sovereign AI & Compliance Architect for Fintech",
-  description: "I build secure, SOC2-compliant Private GPT infrastructure for regulated industries. Architecting Sovereign AI on Cloud and On-Prem.",
+  title: "Saravanan Gnanaguru | Sovereign AI Architect & Fractional CTO",
+  description: "I build secure, SOC2-compliant Private GPT infrastructure for regulated industries. Fractional CTO and advisor for AI-built app security.",
   openGraph: { type: "website", siteName: SITE_NAME, locale: "en_US" },
   twitter: { card: "summary_large_image", creator: "@saransid" },
 };
@@ -37,7 +37,7 @@ export default function RootLayout({
     "name": "Saravanan Gnanaguru",
     "url": SITE_URL,
     "image": PROFILE_IMAGE_URL,
-    "jobTitle": "Sovereign AI Architect & Founder",
+    "jobTitle": "Sovereign AI Architect, Fractional CTO & Founder",
     "description": "Cloud Architect specializing in Sovereign AI infrastructure, Private GPT deployments, and SOC2-compliant automation for Fintech and regulated industries.",
     "worksFor": {
       "@type": "Organization",
@@ -62,11 +62,16 @@ export default function RootLayout({
       "Cost Optimization",
       "AI & Machine Learning",
       "AI Consulting",
-      "AI SDLC Best Practices"
+      "AI SDLC Best Practices",
+      "Fractional CTO",
+      "Technology Advisory",
+      "Software System Architecture",
+      "AI-Built App Security and Compliance"
     ],
     "award": [
       "HashiCorp Ambassador - 2023-2025",
-      "AWS Community Builder - Since 2021"
+      "AWS Community Builder - Since 2021",
+      "Certified Lovable Expert Partner"
     ],
     "alumniOf": [
       {

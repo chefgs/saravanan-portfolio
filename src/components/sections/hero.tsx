@@ -17,6 +17,8 @@ const socialLinks = [
 
 const socialProof = [
   "Sovereign AI Architect",
+  "Fractional CTO",
+  "Certified Lovable Expert Partner",
   "HashiCorp Ambassador (2023-2025)",
   "AWS Community Builder",
   "Delivered for Microsoft/DBS",
@@ -41,6 +43,9 @@ const HeroSection = () => {
               <h1 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl md:text-5xl leading-tight">
                 The Sovereign AI Architect for Regulated Finance.
               </h1>
+              <p className="text-lg font-semibold text-foreground">
+                Fractional CTO helping founders and teams turn AI-developed products into secure, scalable, production-ready systems. Software system architecture, and security and compliance for AI-built apps.
+              </p>
               <p className="mt-6 whitespace-pre-line text-lg text-medium text-foreground">
                 {"I architect secure, compliant Private AI infrastructure for regulated industries — AWS Bedrock, On-Prem vLLM, SOC2/ISO patterns.\n\nI also help engineering teams adopt AI across the full SDLC — tool selection, governance frameworks, and SDLC process discipline.\n\n20+ years of enterprise experience. 50+ production-deployed applications. AWS Community Builder since 2021. HashiCorp Ambassador (2023-2025)"}
               </p>
