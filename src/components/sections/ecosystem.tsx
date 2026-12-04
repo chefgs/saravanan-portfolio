@@ -6,7 +6,7 @@ const ecosystemItems = [
   {
     title: 'AI Engineering Circle',
     description:
-      'A weekly practitioners co-working group for engineers applying AI to real workflows. 8 weeks in. 4.9 stars on Luma. Real problems, real engineers, no slides.',
+      'A community & co-working group for tech practitioners and AI enthusiasts applying AI to real workflows. Running more than 6 months. 4.9 stars on Luma. Real problems, real engineers, no slides.',
     linkLabel: 'Join next session →',
     href: 'https://ai-engineering.in',
   },

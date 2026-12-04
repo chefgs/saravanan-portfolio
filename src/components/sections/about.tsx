@@ -54,19 +54,19 @@ const AboutSection = () => {
                 <div className="grid gap-12 md:grid-cols-2">
                     <div className="space-y-6">
                         <p className="text-muted-foreground leading-relaxed text-justify">
-                            20 years ago I was writing C++ at Wipro. Today I architect Sovereign AI infrastructure for regulated industries and help engineering teams adopt AI without losing the discipline that made them good.
+                            I started out writing C++ at Wipro 20 years ago. Today I design Sovereign AI infrastructure for regulated industries, and help engineering teams adopt AI without losing the good habits that got them here.
                         </p>
                         <p className="text-muted-foreground leading-relaxed text-justify">
-                            Before founding CloudEngine Labs in 2023, I worked across Wipro, Accenture, Capgemini, HCL Technologies, and InfraCloud — from application developer to cloud architect. The through-line was always the same: make complex systems reliable, secure, and auditable.
+                            Along the way I worked at Wipro, Accenture, Capgemini, HCL Technologies and InfraCloud, moving from application developer to cloud architect. The goal stayed the same throughout: make complex systems reliable, secure and easy to audit. In 2023 I founded CloudEngine Labs.
                         </p>
                         <p className="text-muted-foreground leading-relaxed text-justify">
-                            In the last 18 months I added a different kind of proof: 59 production-deployed applications built across 7 AI coding tools — all versioned on GitHub, all with real databases, real auth, real CI/CD, and UI end-to-end test automation. Not prototypes. Production.
+                            Over the last 18 months I’ve also built more than 50 production applications with seven AI coding tools. They’re all on GitHub, with real databases, authentication, CI/CD pipelines and end-to-end UI tests. These are working products, not prototypes.
                         </p>
                         <p className="text-muted-foreground leading-relaxed text-justify">
-                            I also started the AI Engineering Circle — a weekly practitioner co-working group now in its 8th week with a 4.9 Luma rating — because the best way to understand where AI fits in real engineering work is to work through it with other practitioners, not read about it.
+                            I also run AI Engineering Circle, a community &amp; co-working group for tech practitioners and AI enthusiasts, rated 4.9 on Luma. I started it because the best way to learn &amp; share where AI fits in real engineering is to discuss it with others.
                         </p>
                         <p className="text-muted-foreground leading-relaxed text-justify">
-                            AWS Community Builder since 2021. HashiCorp Ambassador since 2023. The case studies below are real. The numbers are real. The Topmate link works.
+                            I’ve been an AWS Community Builder since 2021, and was a HashiCorp Ambassador from 2023 to 2025. The case studies below are real work with real numbers. If you’d like to talk, you can book time with me on Topmate.
                         </p>
                         <Card className="bg-background">
                             <CardHeader>
