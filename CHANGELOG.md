@@ -12,3 +12,9 @@
 ### Blog feed
 - The blog section shows the six latest posts from `gsaravanan.com/feed.xml`, refreshed hourly.
 - If the feed cannot be read, the previous 15 curated posts are shown and the reason is logged.
+
+### Consulting positioning
+- Page title and description now mention Fractional CTO and AI-built app security.
+- Added a consulting line under the hero headline, new badges and skills, and a Consulting services tab (shown first).
+- Every services tab is now in the page HTML, including hidden ones.
+- Added the consulting terms and Certified Lovable Expert Partner to structured data and `llms.txt`.

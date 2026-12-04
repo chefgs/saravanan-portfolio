@@ -4,6 +4,32 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 
 const serviceCategories = [
   {
+    value: 'consulting',
+    title: 'Consulting',
+    services: [
+      {
+        title: 'Fractional CTO',
+        description: 'Part-time technical leadership for founders and product teams.',
+        icon: <Briefcase className="h-10 w-10 text-accent" />,
+      },
+      {
+        title: 'Technology Advisory',
+        description: 'Advice on technology choices, delivery and AI adoption.',
+        icon: <Milestone className="h-10 w-10 text-accent" />,
+      },
+      {
+        title: 'Software System Architecture',
+        description: 'Design and review of secure, scalable, production-ready systems.',
+        icon: <Wrench className="h-10 w-10 text-accent" />,
+      },
+      {
+        title: 'AI-Built App Security & Compliance',
+        description: 'Security and compliance for AI-developed products on the way to production.',
+        icon: <Cpu className="h-10 w-10 text-accent" />,
+      },
+    ],
+  },
+  {
     value: 'devops-cloud',
     title: 'DevOps & Cloud',
     services: [
@@ -87,8 +113,8 @@ const ServicesSection = () => {
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">What I Do</h2>
           <p className="mt-4 text-lg text-muted-foreground">Providing expert services to help your business thrive.</p>
         </div>
-        <Tabs defaultValue="devops-cloud" className="w-full">
-          <TabsList className="grid w-full grid-cols-2 sm:grid-cols-4 mb-8">
+        <Tabs defaultValue="consulting" className="w-full">
+          <TabsList className="grid h-auto w-full grid-cols-2 sm:grid-cols-5 mb-8">
             {serviceCategories.map((category) => (
               <TabsTrigger key={category.value} value={category.value}>
                 {category.title}
@@ -96,7 +122,7 @@ const ServicesSection = () => {
             ))}
           </TabsList>
           {serviceCategories.map((category) => (
-            <TabsContent key={category.value} value={category.value}>
+            <TabsContent key={category.value} value={category.value} forceMount className="data-[state=inactive]:hidden">
               <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
                 {category.services.map((service, index) => (
                   <Card key={index} className="text-center transform transition-transform duration-300 hover:-translate-y-2 hover:shadow-lg bg-card">
