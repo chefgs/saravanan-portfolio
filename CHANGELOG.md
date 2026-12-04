@@ -18,3 +18,8 @@
 - Added a consulting line under the hero headline, new badges and skills, and a Consulting services tab (shown first).
 - Every services tab is now in the page HTML, including hidden ones.
 - Added the consulting terms and Certified Lovable Expert Partner to structured data and `llms.txt`.
+
+### Hero and About copy
+- Shortened the hero introduction.
+- Rewrote the About text in a more natural voice, with HashiCorp dates matching the hero (2023–2025).
+- Updated the AI Engineering Circle description in About and the community card.

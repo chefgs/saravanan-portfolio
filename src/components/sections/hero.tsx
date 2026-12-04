@@ -47,7 +47,7 @@ const HeroSection = () => {
                 Fractional CTO helping founders and teams turn AI-developed products into secure, scalable, production-ready systems. Software system architecture, and security and compliance for AI-built apps.
               </p>
               <p className="mt-6 whitespace-pre-line text-lg text-medium text-foreground">
-                {"I architect secure, compliant Private AI infrastructure for regulated industries — AWS Bedrock, On-Prem vLLM, SOC2/ISO patterns.\n\nI also help engineering teams adopt AI across the full SDLC — tool selection, governance frameworks, and SDLC process discipline.\n\n20+ years of enterprise experience. 50+ production-deployed applications. AWS Community Builder since 2021. HashiCorp Ambassador (2023-2025)"}
+                {"I architect secure, compliant Private AI infrastructure for regulated industries.\n\n20+ years of enterprise experience. 50+ production-deployed applications. AWS Community Builder since 2021. HashiCorp Ambassador (2023-2025)"}
               </p>
               <div className="flex justify-center md:justify-start flex-wrap gap-2 mt-6">
                 {socialProof.map(item => <Badge key={item} variant="secondary">{item}</Badge>)}
