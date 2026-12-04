@@ -1,4 +1,4 @@
-export const SITE_URL = 'https://www.gsaravanan.dev';
+export const SITE_URL = 'https://gsaravanan.dev';
 export const SITE_NAME = 'Saravanan Gnanaguru';
 export const BLOG_URL = 'https://gsaravanan.com';
 export const PROFILE_IMAGE_URL = `${SITE_URL}/saravanan-gnanaguru.jpg`;
