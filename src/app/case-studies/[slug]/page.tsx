@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { caseStudies } from '@/data/case-studies';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -5,6 +6,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { ArrowLeft, CheckCircle2 } from 'lucide-react';
+import { PERSON_ID, SITE_NAME, SITE_URL, jsonLdScript, metaDescription } from '@/lib/site';
 
 interface Props {
     params: Promise<{ slug: string }>;
@@ -16,6 +18,18 @@ export async function generateStaticParams() {
     }));
 }
 
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+    const { slug } = await params;
+    const study = caseStudies.find((s) => s.slug === slug);
+    if (!study) return {};
+
+    return {
+        title: `${study.title} | ${SITE_NAME}`,
+        description: metaDescription(study.overview),
+        alternates: { canonical: `/case-studies/${study.slug}` },
+    };
+}
+
 export default async function CaseStudyPage({ params }: Props) {
     const { slug } = await params;
     const study = caseStudies.find((s) => s.slug === slug);
@@ -24,8 +38,18 @@ export default async function CaseStudyPage({ params }: Props) {
         notFound();
     }
 
+    const jsonLd = {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline: study.title,
+        description: metaDescription(study.overview),
+        url: `${SITE_URL}/case-studies/${study.slug}`,
+        author: { '@type': 'Person', '@id': PERSON_ID, name: SITE_NAME, url: SITE_URL },
+    };
+
     return (
         <article className="min-h-screen bg-background py-16 md:py-24">
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdScript(jsonLd) }} />
             <div className="container mx-auto max-w-4xl px-4 md:px-6">
                 <div className="mb-8">
                     <Button variant="ghost" asChild className="mb-4 pl-0 hover:bg-transparent hover:text-primary">

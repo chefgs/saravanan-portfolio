@@ -1,0 +1,24 @@
+# Saravanan Gnanaguru
+
+> Portfolio of Saravanan Gnanaguru: Sovereign AI infrastructure on cloud and on-prem, compliant automation for regulated industries, and AI adoption across the SDLC.
+
+## Pages
+
+- [Home](https://www.gsaravanan.dev/): Profile, services, projects, latest blog posts, experience and contact.
+- [Workshops](https://www.gsaravanan.dev/workshops): AI workshops for engineering teams, practitioners and founders.
+
+## Case studies
+
+- [How We Cut a Fintech's Cloud Bill by 75% Before Day 1](https://www.gsaravanan.dev/case-studies/fintech-cost-optimization-kubernetes-vs-fargate)
+- [Building a SOC2-Ready "Private GPT" for Regulated Finance](https://www.gsaravanan.dev/case-studies/sovereign-ai-platform-aws-bedrock)
+- [Killing "Ticket Ops": Building a Self-Serve IDP for Fintech Velocity](https://www.gsaravanan.dev/case-studies/fintech-idp-backstage-gcp-governance)
+
+## Writing
+
+- [Blog](https://gsaravanan.com/): Field notes by the same author.
+- [Blog RSS feed](https://gsaravanan.com/feed.xml)
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/saravanan-gnanaguru/)
+- [GitHub](https://github.com/chefgs)
