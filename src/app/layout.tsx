@@ -3,6 +3,7 @@ import localFont from 'next/font/local';
 import './globals.css';
 import { Toaster } from "@/components/ui/toaster"
 import { ThemeProvider } from '@/components/theme-provider';
+import { BLOG_URL, PERSON_ID, PROFILE_IMAGE_URL, SITE_NAME, SITE_URL, jsonLdScript } from '@/lib/site';
 
 const openSans = localFont({
   src: [
@@ -17,8 +18,11 @@ const openSans = localFont({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "Saravanan Gnanaguru | Sovereign AI & Compliance Architect for Fintech",
   description: "I build secure, SOC2-compliant Private GPT infrastructure for regulated industries. Architecting Sovereign AI on Cloud and On-Prem.",
+  openGraph: { type: "website", siteName: SITE_NAME, locale: "en_US" },
+  twitter: { card: "summary_large_image", creator: "@saransid" },
 };
 
 export default function RootLayout({
@@ -29,9 +33,10 @@ export default function RootLayout({
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Person",
+    "@id": PERSON_ID,
     "name": "Saravanan Gnanaguru",
-    "url": "https://gsaravanan.dev",
-    "image": "https://www.gsaravanan.dev/_next/image?url=%2Fsaravanan-gnanaguru.jpg&w=828&q=75",
+    "url": SITE_URL,
+    "image": PROFILE_IMAGE_URL,
     "jobTitle": "Sovereign AI Architect & Founder",
     "description": "Cloud Architect specializing in Sovereign AI infrastructure, Private GPT deployments, and SOC2-compliant automation for Fintech and regulated industries.",
     "worksFor": {
@@ -43,7 +48,8 @@ export default function RootLayout({
       "https://linkedin.com/in/saravanan-gnanaguru",
       "https://twitter.com/saransid",
       "https://github.com/chefgs",
-      "https://dev.to/chefgs"
+      "https://dev.to/chefgs",
+      BLOG_URL
     ],
     "knowsAbout": [
       "Sovereign AI Architecture",
@@ -90,7 +96,7 @@ export default function RootLayout({
         >
           <script
             type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+            dangerouslySetInnerHTML={{ __html: jsonLdScript(jsonLd) }}
           />
           {children}
           <Toaster />

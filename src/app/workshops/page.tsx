@@ -8,6 +8,7 @@ import { Button } from '@/components/ui/button';
 export const metadata: Metadata = {
   title: 'Workshops | Saravanan Gnanaguru',
   description: 'AI workshops for developers, DevOps, QA, security, founders, and engineering teams.',
+  alternates: { canonical: '/workshops' },
 };
 
 const workshopTracks = [
