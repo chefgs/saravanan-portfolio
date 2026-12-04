@@ -23,3 +23,6 @@
 - Shortened the hero introduction.
 - Rewrote the About text in a more natural voice, with HashiCorp dates matching the hero (2023–2025).
 - Updated the AI Engineering Circle description in About and the community card.
+
+### Main address
+- Canonical links, sitemap, robots.txt, structured data and llms.txt now use https://gsaravanan.dev, matching the redirect set in Vercel.

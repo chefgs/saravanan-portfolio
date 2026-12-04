@@ -4,14 +4,14 @@
 
 ## Pages
 
-- [Home](https://www.gsaravanan.dev/): Profile, services, projects, latest blog posts, experience and contact.
-- [Workshops](https://www.gsaravanan.dev/workshops): AI workshops for engineering teams, practitioners and founders.
+- [Home](https://gsaravanan.dev/): Profile, services, projects, latest blog posts, experience and contact.
+- [Workshops](https://gsaravanan.dev/workshops): AI workshops for engineering teams, practitioners and founders.
 
 ## Case studies
 
-- [How We Cut a Fintech's Cloud Bill by 75% Before Day 1](https://www.gsaravanan.dev/case-studies/fintech-cost-optimization-kubernetes-vs-fargate)
-- [Building a SOC2-Ready "Private GPT" for Regulated Finance](https://www.gsaravanan.dev/case-studies/sovereign-ai-platform-aws-bedrock)
-- [Killing "Ticket Ops": Building a Self-Serve IDP for Fintech Velocity](https://www.gsaravanan.dev/case-studies/fintech-idp-backstage-gcp-governance)
+- [How We Cut a Fintech's Cloud Bill by 75% Before Day 1](https://gsaravanan.dev/case-studies/fintech-cost-optimization-kubernetes-vs-fargate)
+- [Building a SOC2-Ready "Private GPT" for Regulated Finance](https://gsaravanan.dev/case-studies/sovereign-ai-platform-aws-bedrock)
+- [Killing "Ticket Ops": Building a Self-Serve IDP for Fintech Velocity](https://gsaravanan.dev/case-studies/fintech-idp-backstage-gcp-governance)
 
 ## Writing
 
