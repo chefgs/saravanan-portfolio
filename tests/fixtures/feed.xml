@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Saravanan Blog</title>
+    <link>https://gsaravanan.com</link>
+    <item>
+      <title>Older post: Terraform &amp; &quot;drift&quot;</title>
+      <link>https://gsaravanan.com/posts/older</link>
+      <description><![CDATA[Uses <state> files & plans.]]></description>
+      <pubDate>Mon, 05 Jan 2026 00:00:00 GMT</pubDate>
+      <category>devops</category>
+    </item>
+    <item>
+      <title>Newer post &#8212; what&#x27;s changed</title>
+      <link>https://gsaravanan.com/posts/newer</link>
+      <description>Checklist</description>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <category>ai-sdlc</category>
+      <category>Supply Chain</category>
+      <category>Rust</category>
+      <category>Rust</category>
+      <category>Security</category>
+      <category>Checklist</category>
+    </item>
+    <item>
+      <title>Script link</title>
+      <link>javascript:alert(1)</link>
+    </item>
+    <item>
+      <title>Another host</title>
+      <link>https://example.com/posts/x</link>
+    </item>
+    <item>
+      <link>https://gsaravanan.com/posts/untitled</link>
+    </item>
+    <item>
+      <title>No date or topic</title>
+      <link>https://gsaravanan.com/posts/bare</link>
+      <pubDate>not a date</pubDate>
+    </item>
+  </channel>
+</rss>
